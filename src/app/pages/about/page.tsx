@@ -23,12 +23,7 @@ export default function AboutPage() {
           </h1>
         </div>
         <div className="grid gap-6 text-lg leading-8 text-brand-brown/78">
-          <p>{brandPromise}</p>
-          <p>
-            SoulFire was not designed from a perfectly formed plan. It emerged
-            as family traditions, friendships, travel, healing, experimentation,
-            and opportunity began to reveal their connection.
-          </p>
+          <p>Rooted in Black Southern and Caribbean food traditions, SoulFire Soups grew out of family gatherings, friendships, and a shared appreciation for good food, drinks, and laughter. Over time, experimentation, shared ideas, and influences from diverse cultures helped shape SoulFire Soups into the business it is today.</p>
         </div>
       </section>
 
@@ -36,7 +31,7 @@ export default function AboutPage() {
         <Reveal className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <SoupVisual
             color="#d99b2d"
-            label="Patricia, founder of SoulFire"
+            label="Patricia, founder of SoulFire Soups"
             className="min-h-[420px]"
             image={photos.patricia}
             alt="Patricia, founder of SoulFire Soups, smiling in her kitchen"
@@ -48,13 +43,9 @@ export default function AboutPage() {
             <h2 className="font-display text-4xl font-bold leading-tight text-brand-blush md:text-5xl">
               The meal has always been about more than the meal.
             </h2>
-            <p className="mt-6">
-              At the annual Soup, Pudding & Pie Parties, friends brought pots
-              of their best soups, tasted up to nine creations, debated their
-              favorites, and celebrated the cooks with love. The room made one
-              thing clear: food can make connection, belonging, and joy feel
-              effortless.
-            </p>
+            <p className="mt-6">Before there was SoulFire Soups, there were Pudding &amp; Pie Parties, where friends and family gathered around the table for good food, drinks, and plenty of laughter. Over time, those gatherings gave way to annual soup competitions, with everyone bringing pots of their best creations and sometimes tasting as many as nine different soups.</p>
+            <p className="mt-6">We voted, bragged, debated our favorites, and celebrated the cooks with love and plenty of laughter. There was excitement in discovering which soup would win, sharing that one memorable spoonful, and appreciating the creativity everyone brought to the table.</p>
+            <p className="mt-6">Those gatherings sparked the idea for SoulFire Soups and continue to influence my approach to making soup today. That ritual of one intentional taste still guides every bowl: layered flavors, contrasting textures, thoughtful toppings, and a little of the cook's personality, carrying forward the creativity and shared appreciation for good food that started it all.</p>
           </div>
         </Reveal>
       </section>
@@ -76,12 +67,12 @@ export default function AboutPage() {
                   <p className="font-display text-2xl font-bold text-brand-red">{chapter.year}</p>
                   <div>
                     <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-green">
-                      Chapter {index + 1}
+                      {"chapter" in chapter ? chapter.chapter : `Chapter ${index + 1}`}
                     </p>
                     <h3 className="mt-2 font-display text-3xl font-bold leading-tight text-brand-brown">
                       {chapter.title}
                     </h3>
-                    <p className="mt-4 max-w-xl leading-7 text-brand-brown/85">{chapter.text}</p>
+                    <p className="mt-4 max-w-xl whitespace-pre-line leading-7 text-brand-brown/85">{chapter.text}</p>
                   </div>
                 </Reveal>
               </li>
@@ -96,14 +87,11 @@ export default function AboutPage() {
             <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-brand-red">
               Today
             </p>
-            <h2 className="font-display text-4xl font-bold leading-tight text-brand-brown md:text-6xl">
+            <h2 className="whitespace-nowrap font-display text-[1.35rem] font-bold leading-tight text-brand-brown min-[430px]:text-2xl md:text-5xl">
               Ignite Flavor. Celebrate Soul.
             </h2>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-brand-brown/90">
-              Today, SoulFire creates soups rooted in Southern Black and
-              Caribbean traditions, with room for global flavors and the people
-              who keep expanding the story. Each bowl is crafted for comfort,
-              choice, and connection.
+              Today, SoulFire Soups reflects my love of good food, creativity, and the connections that happen around the table. As the business grows, I'm continuing to explore new recipes, draw inspiration from different cultures, and find opportunities to share my soups with more people.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/pages/menu" variant="secondary">
@@ -114,14 +102,7 @@ export default function AboutPage() {
               </ButtonLink>
             </div>
           </div>
-          <SoupVisual
-            color="#366834"
-            label="comfort, choice, connection"
-            tone="light"
-            className="min-h-[360px]"
-            image={stockImages.goldenBowl}
-            alt="A golden bowl of soup with crisp toppings"
-          />
+
         </Reveal>
       </section>
     </div>

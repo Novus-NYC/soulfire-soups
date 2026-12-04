@@ -15,9 +15,7 @@ export default function Footer() {
             className="mb-5 h-auto w-44"
           />
           <p className="mt-5 text-base leading-7 text-brand-blush/78">
-            Small-batch soups inspired by Black Southern staples, Caribbean and
-            Latin spices, global influences, and the stories carried into every
-            bowl.
+            Small-batch soups rooted in Black, Southern, and Caribbean culinary traditions, made with seasonal ingredients and inspired by flavors discovered through travel.
           </p>
         </div>
 
@@ -35,9 +33,6 @@ export default function Footer() {
         </div>
 
         <div>
-          <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-brand-gold">
-            Order
-          </h2>
           <div className="grid gap-3 text-sm text-brand-blush/80">
             <Link
               href={squareOrderUrl}
@@ -47,7 +42,7 @@ export default function Footer() {
             >
               Order on Square
             </Link>
-            <p>Seasonal batches and special offerings are shared as available.</p>
+            <p>Explore our rotating weekly menu and order your favorite soups.</p>
           </div>
         </div>
       </div>

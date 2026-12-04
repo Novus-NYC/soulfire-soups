@@ -1,7 +1,6 @@
-import ButtonLink from "@/lib/components/button-link"
 import type { Metadata } from "next"
 import SoupVisual from "@/lib/components/soup-visual"
-import { squareOrderUrl, stockImages } from "@/lib/site-data"
+import { squareOrderUrl, photos } from "@/lib/site-data"
 
 export const metadata: Metadata = {
   title: "Contact | SoulFire Soups",
@@ -23,26 +22,15 @@ export default function ContactPage() {
         <div className="grid gap-6">
           <SoupVisual
             color="#cc2127"
-            label="a bowl is waiting"
+            label=""
             className="min-h-[250px]"
-            image={stockImages.rusticSoup}
-            alt="A warm bowl of soup served with bread"
+            image={photos.southernComfort}
+            alt="Southern Comfort soup with collard greens and black-eyed peas"
             priority
           />
           <div className="border-y border-brand-brown/20 py-6">
-            <p className="text-lg leading-8 text-brand-brown/85">
-              Order current batches through Square. For seasonal questions or
-              special requests, use the Square page as the most
-              current point of contact until a dedicated inbox is confirmed.
-            </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href={squareOrderUrl} external>
-                Order Online
-              </ButtonLink>
-              <ButtonLink href="/pages/menu" variant="secondary">
-                Explore the Menu
-              </ButtonLink>
-            </div>
+            <p className="text-lg leading-8 text-brand-brown/85"><a className="underline" href={squareOrderUrl}>Click here to explore our weekly seasonal soup menu</a> and order through Square.</p>
+            <p className="mt-4 text-lg leading-8 text-brand-brown/85">Have a question, special request, or event in mind? I’d love to hear from you at <a className="underline" href="mailto:soulfiresoups@gmail.com">soulfiresoups@gmail.com</a>.</p>
           </div>
         </div>
       </section>
