@@ -52,48 +52,22 @@ export const menuItems = [
     alt: "A bowl of smoked turkey chili with beans",
   },
   {
-    name: "Heritage Peanut Stew",
-    tag: "Signature",
-    color: "#d99b2d",
-    ingredients: ["roasted peanut", "sweet potato", "bird's eye chili"],
-    dietary: "Vegan and gluten-free",
-    detail:
-      "Roasted peanuts, sweet potatoes, greens, aromatics, and a gentle chile warmth. Vegan and gluten-free.",
-    image: stockImages.goldenBowl,
-    alt: "A golden bowl of soup finished with nuts and fresh herbs",
+    name: "Ginger Chicken with Jerk Chicken Dumplings", tag: "Fan Favorite", color: "#d99b2d",
+    ingredients: ["ginger", "homemade chicken broth", "jerk chicken dumplings"], dietary: "",
+    detail: "Homemade ginger chicken broth with jerk-seasoned chicken dumplings.",
+    image: "/photos/GingerChicker&JerkChickenDumplingd.png", alt: "Ginger chicken soup with jerk chicken dumplings",
   },
   {
-    name: "Smoked Jollof Lentil",
-    tag: "Hearty",
-    color: "#cc2127",
-    ingredients: ["red lentil", "tomato", "smoked spice"],
-    dietary: "Plant-forward",
-    detail:
-      "Split red lentils simmered with tomato, ginger, smoked paprika, and jollof-inspired seasoning.",
-    image: stockImages.rusticSoup,
-    alt: "A hearty bowl of soup served with crusty bread",
+    name: "Soul & Spice Ramen", tag: "Chef's Choice", color: "#366834",
+    ingredients: ["homemade vegetable broth", "ramen noodles", "greens"], dietary: "",
+    detail: "A fragrant homemade vegetable broth with warming spices, ramen noodles, and greens. Add brisket or smoked portobello mushrooms.",
+    image: "/photos/Soul&SpiceRamen.png", alt: "Soul & Spice Ramen with greens",
   },
   {
-    name: "Gumbo Z'Herbes",
-    tag: "Chef's choice",
-    color: "#366834",
-    ingredients: ["seven greens", "smoked turkey", "creole herbs"],
-    dietary: "Contains smoked turkey",
-    detail:
-      "A greens-forward New Orleans classic with smoked turkey, herbs, and slow-built creole depth.",
-    image: stockImages.noodleSoup,
-    alt: "A deep bowl of soup on a rustic wooden table",
-  },
-  {
-    name: "Calypso Corn Chowder",
-    tag: "Seasonal",
-    color: "#f3e9e9",
-    ingredients: ["sweet corn", "coconut milk", "thyme"],
-    dietary: "Seasonal batch",
-    detail:
-      "Sweet corn, coconut milk, scallion, thyme, and warming Caribbean spice in a sunny, creamy bowl.",
-    image: stockImages.hero,
-    alt: "A generous food spread with fresh herbs and layered ingredients",
+    name: "Pumpkin Harvest", tag: "Seasonal", color: "#d99b2d",
+    ingredients: ["pumpkin", "sweet corn", "roasted parsnips"], dietary: "",
+    detail: "A velvety pumpkin soup made with homemade vegetable stock, sweet corn, and roasted parsnips.",
+    image: "/photos/PumpkinHarvest.png", alt: "A bowl of Pumpkin Harvest soup",
   },
 ]
 
@@ -108,7 +82,7 @@ export const storyChapters = [
   {
     year: "Late 1990s",
     title: "A family recipe starts the table",
-    text: "SoulFire's roots reach back to the founder's mother's sweet potato pudding, a recipe passed down through her mother and grandmother. Friends in Connecticut began asking for pans to bring to their own holiday tables.",
+    text: "SoulFire Soups' roots reach back to the founder's mother's sweet potato pudding, a recipe passed down through her mother and grandmother. Friends in Connecticut began asking for pans to bring to their own holiday tables.",
   },
   {
     year: "2002",
@@ -126,14 +100,16 @@ export const storyChapters = [
     text: "As the annual party grew to as many as nine soups, full bowls gave way to intentional tastes. Each amuse-bouche became a layered expression of toppings, texture, personality, and the cook's vision.",
   },
   {
-    year: "2025",
-    title: "An idea becomes SoulFire",
-    text: "A season of reflection, an invitation from community builder Ayana, and conversations with family and friends made the idea real. A mofongo-style plantain soup helped shape a customizable, build-your-bowl approach with room for vegetarian choices.",
+    year: "2020", title: "A Pause in the Tradition", chapter: "",
+    text: "The Soup, Pudding & Pie gatherings were put on hold during the COVID-19 pandemic. Since 2020, as Thanksgiving approaches each year, I find myself reminiscing about friends and family coming together from near and far for good food, laughter, lively conversations, and a little friendly competition.\n\nAnd I still look forward to the day we can bring this tradition back!",
   },
   {
-    year: "2025",
-    title: "Shared publicly, then soft launched",
-    text: "A free tasting at Steuben Vintage Closet in May brought longtime supporters, neighbors, salon clients, and passersby together. On November 16, SoulFire soft launched at Soup, Scents & Sculpting, where people tasted, shared feedback, and took soup home.",
+    year: "2024–2025", title: "An Idea Becomes SoulFire Soups", chapter: "Chapter 5",
+    text: "Late 2024 marked the beginning of a difficult and unexpected professional transition. After years in HR and organizational leadership, circumstances at my organization ultimately led to my departure in March 2025. I continued my work in Talent consulting while taking time to consider what might come next.\n\nDuring this period, I traveled, visited friends, and took time to decompress and reflect. I also attended a business workshop, which sparked the idea of turning my longtime love of soup into a business. Conversations with family, friends, and people in my community followed, helping me explore ideas for the brand, business model, and culinary direction of SoulFire Soups.\n\nExperimenting with recipes, including a mofongo-style plantain soup, helped shape a customizable, build-your-bowl approach with different toppings and room for vegetarian choices.",
+  },
+  {
+    year: "2025", title: "From First Tasting to Soft Launch", chapter: "Chapter 6",
+    text: "In May 2025, an invitation from a local business owner and supporter gave me the opportunity to test my soup concept with the public for the first time. Family, friends, neighbors, and people visiting local businesses sampled my initial soups and shared their positive reactions.\n\nOver the following months, I continued experimenting with recipes, refining flavors, and developing the menu. On November 16, 2025, SoulFire Soups officially soft launched at a community event. Guests sampled soups and purchased bowls to take home. It was an exciting milestone and personal achievement.",
   },
 ]
 

@@ -7,7 +7,7 @@ import { inspirations, menuItems, squareOrderUrl } from "@/lib/site-data"
 export const metadata: Metadata = {
   title: "Seasonal Menu | SoulFire Soups",
   description:
-    "Explore SoulFire's small-batch soups, rooted in Southern Black and Caribbean traditions and shaped by global flavors.",
+    "Explore SoulFire Soups' small-batch soups, rooted in Southern Black and Caribbean traditions and shaped by global flavors.",
 }
 
 export default function MenuPage() {
@@ -15,27 +15,22 @@ export default function MenuPage() {
     <div className="paper-grain bg-brand-cream">
       <section className="brand-grain mx-auto grid max-w-7xl gap-10 px-5 py-16 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
         <div>
-          <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-brand-red">
-            Seasonal menu
-          </p>
           <h1 className="font-display text-5xl font-bold leading-tight text-brand-brown md:text-6xl">
-            Small batches with big memory.
+            Experiences Told Through Soup
           </h1>
         </div>
         <div className="grid content-start gap-6 text-lg leading-8 text-brand-brown/80">
-          <p>
-            The menu shifts with ingredients, mood, and season. Each bowl
-            carries the same care that started at the soup parties: an
-            intentional balance of flavor, topping, texture, and personality.
-          </p>
+          <p>Our menu evolves with the seasons, drawing on fresh ingredients and flavors rooted in Black, Southern, and Caribbean culinary traditions. From the early soup parties to the soups we create today, each bowl reflects a thoughtful balance of flavor, texture, and creativity.</p>
+          <p>Our seasonal collection changes throughout the year, with a rotating selection of soups available each week. Check the weekly menu to see what's currently available.</p>
           <ButtonLink href={squareOrderUrl} external>
-            View Full Menu on Square
+            View Weekly Seasonal Menu
           </ButtonLink>
         </div>
       </section>
 
       <section className="px-5 pb-20 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-10">
+          <h2 className="font-display text-4xl font-bold text-brand-brown">Fall &amp; Winter Soups</h2>
           {menuItems.map((item, index) => (
             <Reveal key={item.name}>
               <article className={`grid gap-0 border-y border-brand-brown/18 bg-brand-blush lg:grid-cols-2 ${index % 2 === 1 ? "lg:[&>*:first-child]:order-2" : ""}`}>
@@ -68,26 +63,6 @@ export default function MenuPage() {
             </Reveal>
           ))}
         </div>
-      </section>
-
-      <section className="bg-brand-green px-5 py-16 text-brand-blush lg:px-8">
-        <Reveal className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-          <div>
-            <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-brand-gold">
-              Ingredients of influence
-            </p>
-            <h2 className="font-display text-4xl font-bold md:text-5xl">
-              A menu shaped by more than one pantry, and more than one journey.
-            </h2>
-          </div>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {inspirations.map((item) => (
-              <div key={item} className="bg-brand-blush px-5 py-6 text-brand-brown">
-                {item}
-              </div>
-            ))}
-          </div>
-        </Reveal>
       </section>
 
       <section className="section-shell bg-brand-cream">
