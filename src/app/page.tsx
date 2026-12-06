@@ -30,9 +30,6 @@ export default function HomePage() {
               <ButtonLink href={squareOrderUrl} external>
                 Order Online
               </ButtonLink>
-              <ButtonLink href="/pages/menu" variant="secondary">
-                Explore the Menu
-              </ButtonLink>
             </div>
           </div>
 
@@ -81,7 +78,7 @@ export default function HomePage() {
               </h2>
             </div>
             <ButtonLink href="/pages/menu" variant="secondary">
-              View Full Seasonal Menu
+              Explore the Menu
             </ButtonLink>
           </Reveal>
 
