@@ -2,7 +2,7 @@ import Link from "next/link"
 import ButtonLink from "@/lib/components/button-link"
 import Reveal from "@/lib/components/reveal"
 import SoupVisual from "@/lib/components/soup-visual"
-import { brandPromise, inspirations, menuItems, photos, squareOrderUrl, stockImages, values } from "@/lib/site-data"
+import { menuItems, photos } from "@/lib/site-data"
 
 export default function HomePage() {
   return (
@@ -26,11 +26,6 @@ export default function HomePage() {
               cook, taste, debate, and share. Today, SoulFire Soups makes small-batch
               soups with comfort, choice, and connection at the center.
             </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href={squareOrderUrl} external>
-                Order Online
-              </ButtonLink>
-            </div>
           </div>
 
           <div className="grid min-w-0 gap-4 md:grid-cols-[1fr_0.58fr] md:items-end">
@@ -39,7 +34,7 @@ export default function HomePage() {
                 color="#366834"
                 label="the craft of gathering"
                 className="min-h-52"
-                image="/photos/FamilyGathering.png"
+                image="/photos/family-gathering-updated.jpg"
                 alt="Friends and family gathering around a table"
                 priority
               />
@@ -71,7 +66,7 @@ export default function HomePage() {
           <Reveal className="mb-12 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-brand-red">
-                Seasonal menu preview
+                Menu Preview
               </p>
               <h2 className="font-display text-4xl font-bold text-brand-brown md:text-6xl">
                 Bowls with a point of view.
