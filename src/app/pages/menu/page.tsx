@@ -22,9 +22,6 @@ export default function MenuPage() {
         <div className="grid content-start gap-6 text-lg leading-8 text-brand-brown/80">
           <p>Our menu evolves with the seasons, drawing on fresh ingredients and flavors rooted in Black, Southern, and Caribbean culinary traditions. From the early soup parties to the soups we create today, each bowl reflects a thoughtful balance of flavor, texture, and creativity.</p>
           <p>Our seasonal collection changes throughout the year, with a rotating selection of soups available each week. Check the weekly menu to see what's currently available.</p>
-          <ButtonLink href={squareOrderUrl} external>
-            View Weekly Seasonal Menu
-          </ButtonLink>
         </div>
       </section>
 
